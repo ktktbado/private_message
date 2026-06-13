@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Private Message</title>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M6EDR3L2HF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-M6EDR3L2HF');
+  </script>
+
+  <style>
+
+  .cat-icon {
+
+  width: 120px !important;
+
+  height: auto;
+
+  display: block;
+
+  margin: 0 auto 14px auto;
+
+}
+
+     .headline {
+
+            direction: rtl;
+            text-align: center;
+            font-size: 48px;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+
+        }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #7f4495df;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .container {
+      background: white;
+      width: 100%;
+      max-width: 700px;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      text-align: center;
+      margin-top: 30px;
+      margin-bottom: 30px;
+    }
+
+    .headline {
+      font-size: 34px;
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    .intro-text {
+      color: #666;
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 35px;
+    }
+
+    .music-controls {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 35px;
+      flex-wrap: wrap;
+    }
+
+    .music-button {
+      background: #222;
+      color: white;
+      border: none;
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .section {
+      margin-bottom: 45px;
+      text-align: left;
+    }
+
+    .section img {
+      width: 100%;
+      border-radius: 14px;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .section p {
+          direction: rtl;
+              text-align: center;
+
+      color: #555;
+      font-size: 16px;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .intro-text {
+
+    direction: rtl;
+
+    text-align: center;
+
+}
+
+    @media (max-width: 600px) {
+      .headline {
+        font-size: 28px;
+      }
+
+      .intro-text,
+      .section p {
+        font-size: 15px;
+      }
+
+      .container {
+        padding: 22px;
+      }
+      
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1 class="headline">الى شخص له مكانة مختلفة في قلبي... </h1>
+
+    <p class="intro-text">
+
+يمكن هالكلام تأخر كثير،
+ لكن بعض المشاعر تكبر بصمت حتى يجي اليوم اللي لازم تنقال فيه.
+<br>
+<br>
+
+قبل ما تكملين، أبغاك تشوفين هالصور،
+لأنها تحمل ذكريات قديمة...
+وفي النهاية تحمل شيء ودي أقوله لك من زمان.
+    </p>
+
+    <div class="music-controls">
+      <button class="music-button" onclick="document.getElementById('bg-music').play()">
+        ▶ Play Music
+      </button>
+
+      <button class="music-button" onclick="document.getElementById('bg-music').pause()">
+        ⏸ Pause Music
+      </button>
+    </div>
+
+    <audio id="bg-music" loop>
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="section">
+      <img src="pic1.jpg" alt="Image 1">
+      <p>
+من يوم كنا صغار وأنتِ جزء جميل من أجمل ذكرياتي.      </p>
+    </div>
+
+    <div class="section">
+      <img src="pic2.jpg" alt="Image 2">
+      <p>
+مرت سنين كثيرة، وتغيرت أشياء كثيرة، لكن مكانتك عندي عمرها ما تغيرت.      </p>
+    </div>
+
+    <div class="section">
+      <img src="pic3.jpg" alt="Image 3">
+      <p>
+يمكن ما كنت أعرف أوصف شعوري زمان، لكن اليوم أعرف إنك شخص مهم بالنسبة ليا ولقلبي.      </p>
+    </div>
+
+        <div class="section">
+             <img src="cat.png" alt="Image 3" class="cat-icon">
+      <p>
+من يوم عرفتك وأنا أشوف فيك شيء مختلف.
+كبرنا وتغيرت الأيام، لكن شعوري تجاهك ما راح، بالعكس صار أوضح مع الوقت.
+واليوم حبيت أقول لك الشيء اللي من زمان في خاطري: أنا معجب فيكِ، وأتمنى أشوفك شريكة حياتي إذا ربي كتب لنا النصيب. </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
